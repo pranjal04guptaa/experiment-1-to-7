@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prompt Input Form</title>
+    <script>
+        function enterName() {
+            var fname = prompt("Enter First Name:");
+            var lname = prompt("Enter Last Name:");
+
+            document.getElementById("fname").value = fname;
+            document.getElementById("lname").value = lname;
+        }
+    </script>
+</head>
+<body onload="enterName()">
+
+    <h2>User Form</h2>
+
+    First Name:
+    <input type="text" id="fname" readonly><br><br>
+
+    Last Name:
+    <input type="text" id="lname" readonly>
+
+</body>
+</html>

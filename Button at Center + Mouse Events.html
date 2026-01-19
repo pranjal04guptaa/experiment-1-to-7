@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+    </style>
+
+    <script>
+        function showMessage() {
+            window.status = "Mouse is over the button";
+        }
+
+        function clearMessage() {
+            window.status = "Mouse moved out";
+        }
+    </script>
+</head>
+<body>
+
+    <button onmouseover="showMessage()" onmouseout="clearMessage()">
+        Hover Me
+    </button>
+
+</body>
+</html>
